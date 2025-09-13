@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "canto": "Inferno I",
+    "titolo": "Inferno",
+    "riga": 1,
+    "testo": "Nel mezzo del cammin di nostra vita"
+  },
+  {
+    "id": 2,
+    "canto": "Inferno I",
+    "titolo": "Inferno",
+    "riga": 2,
+    "testo": "mi ritrovai per una selva oscura"
+  },
+  {
+    "id": 3,
+    "canto": "Inferno I",
+    "titolo": "Inferno",
+    "riga": 3,
+    "testo": "ché la diritta via era smarrita"
+  },
+  {
+    "id": 4,
+    "canto": "Inferno III",
+    "titolo": "Inferno",
+    "riga": 1,
+    "testo": "Per me si va nella città dolente"
+  },
+  {
+    "id": 5,
+    "canto": "Purgatorio I",
+    "titolo": "Purgatorio",
+    "riga": 1,
+    "testo": "Voi che siete in piccioletta barca"
+  },
+  {
+    "id": 6,
+    "canto": "Paradiso I",
+    "titolo": "Paradiso",
+    "riga": 1,
+    "testo": "La gloria di colui che tutto move"
+  },
+  {
+    "id": 7,
+    "canto": "Inferno V",
+    "titolo": "Inferno",
+    "riga": 1,
+    "testo": "Amor, ch'a nullo amato amar perdona"
+  },
+  {
+    "id": 8,
+    "canto": "Inf. XXVI",
+    "titolo": "Inferno",
+    "riga": 1,
+    "testo": "Lo maggior corno del mezzo giorno"
+  },
+  {
+    "id": 9,
+    "canto": "Purgatorio IX",
+    "titolo": "Purgatorio",
+    "riga": 1,
+    "testo": "Ben veggio le colpe mie, e la cagion prima"
+  },
+  {
+    "id": 10,
+    "canto": "Paradiso XXXIII",
+    "titolo": "Paradiso",
+    "riga": 1,
+    "testo": "Vergine madre, figlia del tuo figlio"
+  }
+]
